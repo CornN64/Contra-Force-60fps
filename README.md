@@ -63,3 +63,7 @@ made for.
 - **Controls react one frame (1/60 second) later** than in the original when nothing slows down, because of the picture in
   advance.
 - The ROM uses mapper 4 (MMC3), as the original. A flash cartridge must support 256 KB PRG.
+
+## ROM heatmap
+
+![image](rom-heatmap.png)
